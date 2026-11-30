@@ -5,10 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:ios": "vite --host",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
+    "preview:ios": "vite preview --host",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:ios-core": "swiftc -parse-as-library ios/Taskflow.swiftpm/Sources/Core/*.swift ios/Tests/TaskflowCoreTests.swift -o /tmp/taskflow-core-tests && /tmp/taskflow-core-tests && rm -f /tmp/taskflow-core-tests",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
